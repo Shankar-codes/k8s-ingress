@@ -59,7 +59,7 @@ metadata:
 spec:
   ingressClassName: alb
   rules:
-  - host: "app1.ellamma.com"
+  - host: "app1.ellamma.fun"
     http:
       paths:
       - pathType: Prefix
